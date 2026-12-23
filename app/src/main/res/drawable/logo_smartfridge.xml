@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo del boceto, dibujado como vector para que se vea nítido en cualquier pantalla -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="176"
+    android:viewportHeight="176">
+    <path android:fillColor="@color/menta" android:pathData="M44,0h88a44,44 0 0 1 44,44v88a44,44 0 0 1 -44,44h-88a44,44 0 0 1 -44,-44v-88a44,44 0 0 1 44,-44z" />
+    <path android:fillColor="@color/crema" android:pathData="M64,26h48a18,18 0 0 1 18,18v88a18,18 0 0 1 -18,18h-48a18,18 0 0 1 -18,-18v-88a18,18 0 0 1 18,-18z" android:strokeWidth="5" android:strokeColor="@color/azul_nevera" />
+    <path android:pathData="M46,71h84" android:strokeWidth="5" android:strokeColor="@color/azul_nevera" />
+    <path android:pathData="M58,82v17" android:strokeWidth="5" android:strokeColor="@color/verde_nevera" />
+    <path android:pathData="M73,47a21,21 0 0 1 30,0M80,54a11,11 0 0 1 16,0" android:strokeWidth="4" android:strokeColor="@color/verde_nevera" android:strokeLineCap="round" />
+    <path android:fillColor="@color/verde_nevera" android:pathData="M85.5,61a2.5,2.5 0 1 0 5,0a2.5,2.5 0 1 0 -5,0z" />
+    <path android:fillColor="@color/azul_nevera" android:pathData="M75,104a4,4 0 1 0 8,0a4,4 0 1 0 -8,0zM101,104a4,4 0 1 0 8,0a4,4 0 1 0 -8,0z" />
+    <path android:fillColor="@color/rosa" android:pathData="M66,113a5,3 0 1 0 10,0a5,3 0 1 0 -10,0zM108,113a5,3 0 1 0 10,0a5,3 0 1 0 -10,0z" />
+    <path android:pathData="M86,114a7,7 0 0 0 12,0" android:strokeWidth="4" android:strokeColor="@color/azul_nevera" android:strokeLineCap="round" />
+    <path android:fillColor="@color/naranja" android:pathData="M142,20l3,8l8,3l-8,3l-3,8l-3,-8l-8,-3l8,-3z" />
+</vector>

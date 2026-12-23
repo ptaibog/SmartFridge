@@ -1,0 +1,5 @@
+# 1. Copia este archivo y llama a la copia "supabase.properties" (ese no se sube a GitHub).
+# 2. Rellena los dos valores. Están en Supabase: tu proyecto > botón "Connect" o Settings > API Keys.
+# Usa la clave PÚBLICA (publishable, o la antigua "anon"). NUNCA la "secret" ni la "service_role".
+SUPABASE_URL=https://TU-PROYECTO.supabase.co
+SUPABASE_KEY=TU_CLAVE_PUBLICA

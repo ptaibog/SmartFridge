@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Smart Fridge</string>
+
+    <!-- Formularios -->
+    <string name="email">Email</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="nombre_opcional">Nombre (opcional)</string>
+    <string name="iniciar_sesion">Iniciar sesión</string>
+    <string name="crear_cuenta">Crear cuenta</string>
+    <string name="atras">Atrás</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="confirmar_email">Cuenta creada. Te hemos enviado un correo: ábrelo para confirmar tu email y después inicia sesión.</string>
+
+    <!-- Menú -->
+    <string name="ver_nevera">Ver nevera</string>
+    <string name="introducir_alimento">Introducir alimento</string>
+    <string name="cerrar_sesion">Cerrar sesión</string>
+    <string name="cerrar_sesion_pregunta">¿Quieres cerrar la sesión y volver a la pantalla de inicio?</string>
+
+    <!-- Pantallas pendientes -->
+    <string name="titulo_nevera">Mi nevera</string>
+    <string name="titulo_alimento">Nuevo alimento</string>
+    <string name="pantalla_pendiente">Esta pantalla todavía no está hecha.</string>
+
+    <!-- Qué corregir -->
+    <string name="falta_email">Escribe tu email</string>
+    <string name="falta_contrasena">Escribe una contraseña</string>
+    <string name="contrasena_corta">La contraseña debe tener al menos 6 caracteres</string>
+
+    <!-- Errores -->
+    <string name="error_datos_incorrectos">El email o la contraseña no son correctos.</string>
+    <string name="error_email_sin_confirmar">Confirma tu email con el correo que te enviamos y vuelve a intentarlo.</string>
+    <string name="error_email_ya_registrado">Este email ya tiene una cuenta. Inicia sesión.</string>
+    <string name="error_email_no_valido">El email no es válido</string>
+    <string name="error_contrasena_debil">Supabase no acepta esta contraseña. Prueba con una más larga o más difícil.</string>
+    <string name="error_correo_no_enviado">No se ha podido enviar el correo de confirmación a esta dirección.</string>
+    <string name="error_demasiados_intentos">Demasiados intentos. Espera un rato y vuelve a probar.</string>
+    <string name="error_sin_conexion">No hay conexión. Revisa internet y vuelve a intentarlo.</string>
+    <string name="error_desconocido">Algo ha fallado. Vuelve a intentarlo.</string>
+    <string name="carga_lenta">Está tardando más de lo normal. Revisa tu conexión: seguimos intentándolo.</string>
+    <string name="falta_configurar_supabase">Falta configurar Supabase: rellena el archivo supabase.properties (en la carpeta del proyecto) y vuelve a ejecutar la app.</string>
+</resources>
